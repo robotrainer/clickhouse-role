@@ -1,0 +1,8 @@
+---
+- name: Start clickhouse service
+  ansible.builtin.service:
+    name: clickhouse-server
+    state: started
+  tags:
+    - clickhouse
+    - start service
